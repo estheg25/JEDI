@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planetas - Star Wars Jedi: Fallen Order</title>
+
+    <link rel="stylesheet" href="planetas.css">
+</head>
+<body>
+
+    <!-- Fundo animado -->
+    <div class="stars"></div>
+    <div class="stars2"></div>
+    <div class="stars3"></div>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Planetas</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="historia.html">História</a>
+            <a href="personagens.html">Personagens</a>
+            <a href="planetas.html">Planetas</a>
+            <a href="dicas.html">Dicas</a>
+        </nav>
+    </header>
+
+    <!-- Conteúdo -->
+    <main class="planetas-container">
+        <aside class="menu-planetas">
+            <button onclick="mostrarPlaneta('bracca')">Bracca</button>
+            <button onclick="mostrarPlaneta('bogano')">Bogano</button>
+            <button onclick="mostrarPlaneta('zeffo')">Zeffo</button>
+            <button onclick="mostrarPlaneta('dathomir')">Dathomir</button>
+            <button onclick="mostrarPlaneta('kashyyyk')">Kashyyyk</button>
+        </aside>
+
+        <section class="planeta-info">
+            <img id="planeta-img" src="https://i.pinimg.com/1200x/99/6c/8e/996c8e214074770a11b63bec5ab8798c.jpg" alt="Planeta Bracca">
+            <h2 id="planeta-nome">Bracca</h2>
+            <p id="planeta-desc">
+                Um planeta de sucata onde imensas naves da República são desmontadas. É onde Cal Kestis se esconde no início do jogo.
+            </p>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 - Site de fã de Star Wars Jedi: Fallen Order | Desenvolvido por Você</p>
+    </footer>
+
+    <script src="planetas.js"></script>
+</body>
+</html>
